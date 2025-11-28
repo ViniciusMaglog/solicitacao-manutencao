@@ -9,7 +9,14 @@
     "lint": "eslint"
   },
   "dependencies": {
+    "autoprefixer": "^10.4.22",
+    "browser-image-compression": "^2.0.2",
+    "formidable": "^3.5.4",
+    "jspdf": "^3.0.4",
+    "jspdf-autotable": "^5.0.2",
     "next": "16.0.5",
+    "nodemailer": "^7.0.11",
+    "postcss": "^8.5.6",
     "react": "19.2.0",
     "react-dom": "19.2.0"
   },
@@ -17,6 +24,6 @@
     "@tailwindcss/postcss": "^4",
     "eslint": "^9",
     "eslint-config-next": "16.0.5",
-    "tailwindcss": "^4"
+    "tailwindcss": "^3.4.18"
   }
 }
